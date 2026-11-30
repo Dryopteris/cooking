@@ -13,7 +13,8 @@
 
 ## Instructions
 1. Preheat the oven to 425°F and line two baking sheets with parchment paper.
-1. Slice the eggplant into ¼-inch thick rounds. 1. Sprinkle the salt over the slices, tossing them to coat evenly. Let the salted slices sit on a rack or a paper towel-lined pan for 20 minutes.
+1. Slice the eggplant into ¼-inch thick rounds.
+1. Sprinkle the salt over the slices, tossing them to coat evenly. Let the salted slices sit on a rack or a paper towel-lined pan for 20 minutes.
 1. In one shallow bowl, whisk the eggs. 
 1. Place the flour in a second bowl. 
 1. In a third bowl, combine seasoned bread crumbs, ½ cup Parmesan cheese, garlic powder, and basil.
