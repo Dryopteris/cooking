@@ -12,7 +12,7 @@
 - 10 ounces shredded mozzarella cheese
 
 ## Instructions
-1.Preheat the oven to 425°F and line two baking sheets with parchment paper.
+1. Preheat the oven to 425°F and line two baking sheets with parchment paper.
 1. Slice the eggplant into ¼-inch thick rounds. 1. Sprinkle the salt over the slices, tossing them to coat evenly. Let the salted slices sit on a rack or a paper towel-lined pan for 20 minutes.
 1. In one shallow bowl, whisk the eggs. 
 1. Place the flour in a second bowl. 
